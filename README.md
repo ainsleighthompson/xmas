@@ -1,10 +1,3 @@
-# A little something for you
-
-A lightweight GitHub Pages site with 59 carefully selected quotations from public-domain philosophical texts: 10 funny, 24 inspirational, and 25 thought-provoking. Quotes are attributed to their speakers and works.
-
-## Publish the site
-
-In the repository's **Settings → Pages**, choose the `main` branch and `/ (root)` as the publishing source. No backend, account, API key, build step, or paid service is required.
 
 ## Message behavior
 
