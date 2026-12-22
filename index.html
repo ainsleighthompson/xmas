@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#f6f0e5">
+    <meta name="description" content="A small, kind thought for your day.">
+    <title>a lil msg!</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="messages.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="site-header">
+        <span class="header-mark" aria-hidden="true">✳</span>
+        <p>from ainsleigh, to you!</p>
+      </header>
+
+      <section class="message-card" aria-labelledby="message-title">
+        <div class="card-topline" aria-hidden="true">
+          <span class="ornament ornament-left">✦</span>
+          <span class="ornament-rule"></span>
+          <span class="ornament ornament-right">✦</span>
+        </div>
+        <h1 class="message" id="message-title" aria-live="polite" aria-atomic="true"></h1>
+        <p class="message-attribution" id="message-attribution"></p>
+        <div class="message-bottom">
+          <span class="message-dot" aria-hidden="true"></span>
+          <p class="motion-instruction" id="motion-instruction" role="status" aria-live="polite">Give your phone a gentle shake for another message.</p>
+          <span class="message-dot" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <footer class="page-footer">
+        <span class="footer-line"></span>
+        <p>made for you ;P</p>
+        <span class="footer-line"></span>
+      </footer>
+    </main>
+  </body>
+</html>
